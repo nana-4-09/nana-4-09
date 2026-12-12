@@ -25,7 +25,12 @@ Show Github Stats (rn i have no info)
 
 --> 
 
+<!--
+
+Visitor Count (rn i have no info)
+
 <p align="center"> 
   Visitor count<br>
   <img src="https://profile-counter.glitch.me/nana-4-09/count.svg" />
 </p>
+--> 
