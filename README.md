@@ -17,13 +17,10 @@ Show Language Stats (rn i have no info)
 </a>
 -->
 
-<!--
-
-Show Github Stats (rn i have no info)
 
 <img src="https://github-readme-stats.vercel.app/api?username=nana-4-09&&show_icons=true&theme=radical&line_height=27&v=5" alt="Nana's GitHub Stats" />
 
---> 
+
 
 <!--
 
