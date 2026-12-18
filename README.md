@@ -7,15 +7,13 @@ Currently a student. Participating in many Hackathons, Competitions or Programes
 ## Communities 💕
 - Participant in [Hackclub Programes](https://hackclub.com/programs)
 
-
-<!--
-
-Show Language Stats (rn i have no info)
+<br>
 
 <a href="https://github.com/nana-4-09">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nana-4-09&theme=radical&hide=glsl,python" />
 </a>
--->
+
+<br><br>
 
 
 <img src="https://github-readme-stats.vercel.app/api?username=nana-4-09&&show_icons=true&theme=radical&line_height=27&v=5" alt="Nana's GitHub Stats" />
